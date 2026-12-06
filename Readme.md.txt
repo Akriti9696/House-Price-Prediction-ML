@@ -37,7 +37,7 @@ This project predicts house prices based on different features such as area, num
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Akriti9696/House-Price-Prediction-ML/tree/main
 ```
 
 Navigate into the project:
